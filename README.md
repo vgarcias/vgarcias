@@ -8,7 +8,7 @@ For 20+ years I have built and maintained the software companies run on: WordPre
 
 ## Open source desktop apps
 
-In 2026 I started publishing the tools I build for my own work. They are native apps written in Rust. Most ship installers for Windows, macOS and Linux, built by GitHub Actions on each release.
+In 2026 I started publishing desktop apps as open source. They are native apps written in Rust. Most ship installers for Windows, macOS and Linux, built by GitHub Actions on each release.
 
 | App | What it does | Built with | Release |
 |---|---|---|---|
