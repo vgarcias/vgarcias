@@ -1,301 +1,57 @@
-# Hi there 👋 I'm Victor García
+# Víctor García Sánchez
 
-## Senior Full Stack Developer | WordPress Solutions Engineer | API Integration Specialist
+**Senior Full Stack Developer · WordPress & PHP · AI-assisted development and automation**
 
-> **Building business solutions, not just websites.**
+Veracruz, Mexico · Remote (GMT-6), full overlap with US business hours · [LinkedIn](https://www.linkedin.com/in/vgarcias)
 
-For more than **20 years**, I've been designing, developing and maintaining software solutions that help organizations improve the way they operate.
+For 20+ years I have built and maintained the software companies run on: WordPress platforms, PHP applications, API integrations and the Linux servers under them. Since 2025 I work with AI tools every day: Claude Code for development, Zapier and n8n for automation.
 
-My experience goes far beyond building websites.
+## Open source desktop apps
 
-I specialize in connecting business processes with technology through software engineering, automation, APIs and infrastructure.
+In 2026 I started publishing the tools I build for my own work. They are native apps written in Rust. Most ship installers for Windows, macOS and Linux, built by GitHub Actions on each release.
 
----
+| App | What it does | Built with | Release |
+|---|---|---|---|
+| [Temiktli](https://github.com/vgarcias/temiktli) | Visual HTML and CSS editor. Edit on the page with the code in sight, templates with editable regions, find and replace across the site, validation and broken link checks. | Rust, WebView (wry), JavaScript | ![release](https://img.shields.io/github/v/release/vgarcias/temiktli?label=) |
+| [OpenSUA](https://github.com/vgarcias/OpenSUA) | Open alternative to SUA, the program Mexican employers use to calculate social security contributions (IMSS). Employers, workers, contribution calculation and `.SUA` payment files. | Rust, Slint | ![release](https://img.shields.io/github/v/release/vgarcias/OpenSUA?label=) |
+| [Pyrotecnika](https://github.com/vgarcias/pyrotecnika) | Bitmap image editor: layers, selections, retouching, filters and optimized export for the web. Opens old Fireworks PNG files. | Rust, egui, wgpu | ![release](https://img.shields.io/github/v/release/vgarcias/pyrotecnika?label=) |
+| [Amatla](https://github.com/vgarcias/amatla) | LinkedIn content studio: post queue, profile drafts and an AI-generated image for each post (Cloudflare Workers AI, OpenRouter or Gemini). | Rust, egui | ![release](https://img.shields.io/github/v/release/vgarcias/amatla?label=) |
+| [Cuikani](https://github.com/vgarcias/Cuikani) | Saves the audio of a YouTube link as MP3 with cover art and metadata. A graphical interface over yt-dlp and ffmpeg. | Rust, egui | ![release](https://img.shields.io/github/v/release/vgarcias/Cuikani?label=) |
+| [Kuepaloni](https://github.com/vgarcias/Kuepaloni) | Converts WebP and AVIF images to PNG by drag and drop. One portable `.exe` for Windows. | Rust, egui | ![release](https://img.shields.io/github/v/release/vgarcias/Kuepaloni?label=) |
 
-# 🚀 About Me
+## Web projects
 
-I'm a Full Stack Developer from Mexico with extensive experience building software for:
+| Project | What it is | Built with |
+|---|---|---|
+| [midinero](https://github.com/vgarcias/midinero) | Personal finance tracker ([live](https://midinero-eosin.vercel.app)) | React, Vite, Supabase, Tailwind CSS |
+| [yoga-andrea](https://github.com/vgarcias/yoga-andrea) | Class booking site for a yoga studio ([live](https://yoga-andrea-wheat.vercel.app)) | Next.js, TypeScript, Tailwind CSS |
+| WordPress themes | Custom themes for client sites: [natural-dentistry](https://github.com/vgarcias/natural-dentistry), [rrachelsieder](https://github.com/vgarcias/rrachelsieder), [carlosyflores](https://github.com/vgarcias/carlosyflores), [dequintaproduccion](https://github.com/vgarcias/dequintaproduccion) | WordPress, PHP |
+| [expediamedicus](https://github.com/vgarcias/expediamedicus) | Medical records app for health professionals (2012) | PHP |
 
-- 🏥 Healthcare
-- 🏛 Government
-- 📺 Media
-- 🏨 Tourism
-- 💼 Enterprise
-- 🚀 Technology Startups
+## Work
 
-Throughout my career I've worked as:
+- **Riviera Maya Haciendas** (Jan 2026 – present). Software Engineer / IT Systems at a luxury vacation rental company with 55 properties. Four integrations in production with Zapier, n8n and REST APIs: Guesty to Pipedrive, Outlook to Reply.io, Pipedrive to PandaDoc and YouTube to MySQL.
+- **Run Riviera** (Feb – Aug 2026). Senior WordPress Developer, contractor. 11 WordPress sites migrated in six months.
+- **Canal Once**, Mexico's public television broadcaster (Jul – Dec 2025). Audited and optimized a WordPress platform with 100,000+ posts and archived 35,000+ videos through the YouTube Data API.
+- **Freelance** (2016 – present). 50+ sites and web applications delivered, 20+ WordPress clients, and WooCommerce stores with revenue up 50% on average.
+- **Earlier:** IT Director at GD Construcciones, Web and Social Media Officer at ProMéxico, CTO at Subastas Virtuales (an online auction platform with its own ERP/CRM in ASP.NET and C#) and Web Hosting Product Manager at Prodigyweb de Telmex.
 
-- Full Stack Developer
-- Software Architect
-- WordPress Engineer
-- IT Manager
-- CTO
-- Infrastructure Administrator
+## Stack
 
-I enjoy solving complex business problems through simple, maintainable software.
+- **AI and automation:** Claude Code, Zapier, n8n, OpenAI API, prompt engineering
+- **WordPress:** custom themes and plugins, Gutenberg, WooCommerce, REST API, WP-CLI, migrations, performance, Core Web Vitals, technical SEO
+- **Backend:** PHP 8, Laravel, C# / ASP.NET, MySQL, MariaDB, SQL Server
+- **Frontend:** JavaScript, React, HTML, CSS, Tailwind CSS
+- **Desktop:** Rust (egui, Slint)
+- **Integrations:** REST APIs, webhooks, OAuth 2.0, Guesty, Pipedrive, PandaDoc, Reply.io, YouTube Data API
+- **Infrastructure:** Linux, Nginx, Apache, Docker, Git, GitHub Actions
 
----
+## Certifications
 
-# 💡 What I Do
+- [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/G3O9KDAIB26C) (8 courses), Google / Coursera, 2026
+- [Google AI Essentials](https://coursera.org/account/accomplishments/specialization/0HB0IEV54D0U), Google / Coursera, 2026
+- Claude Academy (Anthropic), 2026: [Claude Code 101](https://academy.claude.com/verify/18a00f9cfc6eb7c457855d18bd5cea78), [Claude 101](https://academy.claude.com/verify/9256125a6df7704fdf12374ab7fe221a) and [Introduction to Claude Cowork](https://academy.claude.com/verify/7252dd294a7ff649888f85c7429fa84c)
 
-## Web Developer
+## Contact
 
-- HTML
-- CSS
-- JavaScript
-- WordPress
-- Drupal
-- Joomla
-- Umbraco
-- JQuery
-- Bootstrap
-- Foundation
-
----
-
-## Enterprise WordPress
-
-- Custom Themes
-- Custom Plugins
-- WooCommerce
-- Gutenberg
-- WordPress REST API
-- Technical SEO
-- Performance Optimization
-- Website Modernization
-
----
-
-## Software Engineering
-
-- PHP
-- Laravel
-- ASP.NET
-- C#
-- SQL
-- MySQL
-- MariaDB
-
----
-
-## API Integrations
-
-I enjoy connecting platforms.
-
-Examples include:
-
-- Guesty
-- Pipedrive
-- Outlook
-- PandaDoc
-- YouTube Data API
-- Facebook Graph API
-- REST APIs
-- JSON
-- Webhooks
-
----
-
-## Automation
-
-Using automation to eliminate repetitive work.
-
-Technologies:
-
-- Zapier
-- CRM Automation
-- Business Automation
-- Workflow Design
-
----
-
-## Infrastructure
-
-Production environments using:
-
-- Linux
-- Ubuntu
-- Debian
-- Docker
-- Apache
-- Nginx
-- SSH
-- Git
-- GitHub
-- cPanel
-- Plesk
-
----
-
-# 🏆 Career Highlights
-
-## 30 Years Building Software
-
-Started developing web solutions during the early years of the commercial Internet in Mexico.
-
----
-
-## Enterprise WordPress
-
-Developed and maintained more than **50 professional websites**.
-
----
-
-## Software Architecture
-
-Designed a Virtual Auction Platform that evolved into a complete ERP.
-
----
-
-## Large Scale WordPress
-
-Optimized WordPress installations containing over **100,000 published articles**.
-
----
-
-## Digital Archives
-
-Developed applications managing more than **35,000 YouTube videos** through API integrations.
-
----
-
-## Automation
-
-Designed business workflows connecting:
-
-- Guesty
-- Pipedrive
-- Outlook
-- Reply.io
-- PandaDoc
-
----
-
-# 🧰 Tech Stack
-
-## Languages
-
-```text
-PHP
-JavaScript
-SQL
-C#
-HTML
-CSS
-```
-
-## Frameworks
-
-```text
-Laravel
-CakePHP
-Bootstrap
-WordPress
-WooCommerce
-```
-
-## Infrastructure
-
-```text
-Linux
-Docker
-Apache
-Nginx
-GitHub
-SSH
-```
-
-## Integrations
-
-```text
-REST APIs
-Zapier
-Guesty
-Pipedrive
-YouTube API
-Facebook Graph API
-```
-
----
-
-# 🌎 Featured Projects
-
-## Subastas Virtuales ERP
-
-Designed and developed an online auction platform that evolved into a configurable ERP supporting inventory, auctions, customers, reporting and administration.
-
----
-
-## Canal Once
-
-Enterprise WordPress platform
-
-- 100,000+ Posts
-- 35,000+ Videos
-- Laravel Applications
-- PHP Development
-- YouTube API
-
----
-
-## Workflow Automation
-
-Designed integrations such as:
-
-Guesty → Pipedrive
-
-Outlook → Reply.io
-
-Pipedrive → PandaDoc
-
-YouTube → MySQL
-
----
-
-# 📚 Currently Interested In
-
-- AI-assisted Software Development
-- WordPress at Enterprise Scale
-- Software Architecture
-- Laravel
-- API Design
-- Docker
-- DevOps
-- Automation
-- Business Systems
-- Performance Optimization
-
----
-
-# ✍ Technical Philosophy
-
-I believe software should simplify business operations.
-
-Whether building an ERP, an enterprise WordPress platform or an API integration, my objective is always the same:
-
-Create software that is:
-
-- Reliable
-- Maintainable
-- Scalable
-- Easy to understand
-- Built for long-term value
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in collaborating on projects involving:
-
-- Enterprise WordPress
-- PHP Development
-- Laravel
-- Software Architecture
-- API Integrations
-- Automation
-- Linux Infrastructure
-- Technical Consulting
-
----
-
-> **"Great software isn't measured by lines of code. It's measured by how much simpler it makes people's work."**
+Have a slow WordPress site, or a process that should run on its own? Message me on [LinkedIn](https://www.linkedin.com/in/vgarcias). I work in English and Spanish.
